@@ -1,0 +1,73 @@
+[26-Sep-2025 14:13:59 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 4
+[26-Sep-2025 14:13:59 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ejasyjrp_marrongym'@'localhost' (using password: YES) in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php:8
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php(8): mysqli->__construct('localhost', 'ejasyjrp_marron...', '{a;aI,wz', 'ejasyjrp_marron...')
+#1 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php(1): include('/home/ejasyjrp/...')
+#2 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 8
+[26-Sep-2025 14:14:01 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 4
+[26-Sep-2025 14:14:01 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ejasyjrp_marrongym'@'localhost' (using password: YES) in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php:8
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php(8): mysqli->__construct('localhost', 'ejasyjrp_marron...', '{a;aI,wz', 'ejasyjrp_marron...')
+#1 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php(1): include('/home/ejasyjrp/...')
+#2 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 8
+[26-Sep-2025 14:14:50 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 4
+[26-Sep-2025 14:14:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ejasyjrp_marrongym'@'localhost' (using password: YES) in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php:8
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php(8): mysqli->__construct('localhost', 'ejasyjrp_marron...', '{a;aI,wz', 'ejasyjrp_marron...')
+#1 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php(1): include('/home/ejasyjrp/...')
+#2 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 8
+[26-Sep-2025 14:14:53 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 4
+[26-Sep-2025 14:14:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ejasyjrp_marrongym'@'localhost' (using password: YES) in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php:8
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php(8): mysqli->__construct('localhost', 'ejasyjrp_marron...', '{a;aI,wz', 'ejasyjrp_marron...')
+#1 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php(1): include('/home/ejasyjrp/...')
+#2 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 8
+[26-Sep-2025 14:15:04 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 4
+[26-Sep-2025 14:15:04 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ejasyjrp_marrongym'@'localhost' (using password: YES) in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php:8
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php(8): mysqli->__construct('localhost', 'ejasyjrp_marron...', '{a;aI,wz', 'ejasyjrp_marron...')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 8
+[26-Sep-2025 14:15:05 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 4
+[26-Sep-2025 14:15:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'ejasyjrp_marrongym'@'localhost' (using password: YES) in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php:8
+Stack trace:
+#0 /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php(8): mysqli->__construct('localhost', 'ejasyjrp_marron...', '{a;aI,wz', 'ejasyjrp_marron...')
+#1 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conexion.php on line 8
+[26-Sep-2025 14:34:30 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conectbd.php on line 6
+[26-Sep-2025 14:34:30 UTC] PHP Warning:  Undefined variable $conn in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 5
+[26-Sep-2025 14:34:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 5
+[26-Sep-2025 14:34:32 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conectbd.php on line 6
+[26-Sep-2025 14:34:32 UTC] PHP Warning:  Undefined variable $conn in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 5
+[26-Sep-2025 14:34:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 5
+[26-Sep-2025 14:34:35 UTC] PHP Warning:  Undefined variable $moE in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/conectbd.php on line 6
+[26-Sep-2025 14:34:35 UTC] PHP Warning:  Undefined variable $conn in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 5
+[26-Sep-2025 14:34:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 5
+[27-Sep-2025 16:07:29 UTC] PHP Warning:  Undefined variable $conn in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 6
+[27-Sep-2025 16:07:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 6
+[27-Sep-2025 16:07:30 UTC] PHP Warning:  Undefined variable $conn in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 6
+[27-Sep-2025 16:07:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 6
+[27-Sep-2025 16:07:36 UTC] PHP Warning:  Undefined variable $conn in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 6
+[27-Sep-2025 16:07:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/ejasyjrp/marrongym.rodokizzzdev.com/Act2.2/index.php on line 6
